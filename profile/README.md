@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bebbisch.ch"><img src="https://avatars.githubusercontent.com/u/364160500?s=200&amp;v=4" width="88" alt="Bebbisch-Logo"></a>
+  <a href="https://bebbisch.ch"><img src="https://github.com/bebbisch/.github/raw/refs/heads/main/profile/basel.svg" width="100%" alt="Bebbisch – Basel am Rhein mit der Mittleren Brücke, dem Münster und den Roche-Türmen"></a>
 </p>
 <h1 align="center">Sali, mir sinn Bebbisch!</h1>
 <p align="center">
