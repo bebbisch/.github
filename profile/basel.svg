@@ -72,14 +72,14 @@
   <g stroke="#bcd0be" stroke-width="2.4" stroke-linecap="round"><path d="M0 250h13"/><path d="M179 263h84"/><path d="M358 276h72"/><path d="M537 289h60"/><path d="M716 302h48"/><path d="M895 256h36"/><path d="M1074 269h24"/><path d="M42 282h95"/><path d="M221 295h83"/><path d="M400 308h71"/><path d="M579 262h59"/><path d="M758 275h47"/><path d="M937 288h35"/><path d="M1116 301h23"/><path d="M84 255h94"/><path d="M263 268h82"/><path d="M442 281h70"/><path d="M621 294h58"/><path d="M800 307h46"/><path d="M979 261h34"/><path d="M1158 274h22"/><path d="M126 287h93"/><path d="M305 300h81"/><path d="M484 254h69"/><path d="M663 267h57"/><path d="M842 280h45"/><path d="M1021 293h33"/><path d="M1200 306h21"/><path d="M168 260h92"/><path d="M347 273h80"/><path d="M526 286h68"/><path d="M705 299h56"/><path d="M884 253h44"/><path d="M1063 266h32"/><path d="M31 279h20"/><path d="M210 292h91"/></g>
   <g transform="translate(-30 211)"><use xlink:href="#bogen" x="0"/><use xlink:href="#bogen" x="108"/><use xlink:href="#bogen" x="216"/><use xlink:href="#bogen" x="324"/><use xlink:href="#bogen" x="432"/><use xlink:href="#bogen" x="540"/><use xlink:href="#bogen" x="648"/><path fill="#20343e" d="M0-4h780v10H0Z"/><rect y="-12" width="774" height="8" fill="url(#rail)"/><path d="M0-13h775" stroke="#223440" stroke-width="2"/></g>
   <g transform="translate(330 198)"><path fill="#a14434" d="M0 1v-24h25V1Z"/><path fill="#253840" d="M-5-22 12-45 30-22ZM9 0v-12q4-7 8 0V0Z"/><path stroke="#273940" stroke-width="2" d="M12-39v-14"/></g>
-  <path fill="#172d35" d="M706 243 762 230 1260 219v13L770 246 704 260Z"/>
+  <path fill="#172d35" d="M706 212 762 212 1260 219v13L770 246 704 260Z"/>
   <g transform="translate(1030 265)"><path fill="#182e36" d="M0 0h103L91 10H14Z"/><path fill="#fef0ce" d="M20-2v-14h54L89-2Z"/><path fill="#d43934" d="M15-19h62v4H15Z"/><path stroke="#304750" stroke-width="8" stroke-dasharray="10 3" d="M24-9h51"/><path fill="none" stroke="#c7dfd2" stroke-width="2" d="M94 12h72M60 18h66"/></g>
-  <g transform="translate(52 72) scale(1.65)">
+  <g transform="translate(52 52) scale(1.65)">
     <rect width="64" height="64" rx="14" fill="#171717"/>
     <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
     <circle cx="48" cy="16" r="6" fill="#d91c24"/>
     <text x="16" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#ffffff">B</text>
   </g>
-  <text x="178" y="151" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="83" font-weight="bold" letter-spacing="-4" fill="#171717">Bebbisch</text>
+  <text x="178" y="131" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="83" font-weight="bold" letter-spacing="-4" fill="#171717">Bebbisch</text>
 </g>
 </svg>
